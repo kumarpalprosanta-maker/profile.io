@@ -1,0 +1,270 @@
+*{
+    background-color: black;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    width: 80%;
+    background-color: #000; /* black */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    z-index: 1000;
+    border-bottom: 2px solid #0f0; /* green border */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+
+  .navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0f0;
+    text-decoration: none;
+  }
+
+  .navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+  }
+
+  .navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+  }
+
+  .navbar ul li a:hover {
+    color: #0f0;
+  }
+
+  .search-box {
+    display: flex;
+    align-items: center;
+    background: #222;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #0f0;
+  }
+
+  .search-box input {
+    border: none;
+    outline: none;
+    padding: 8px 12px;
+    background: transparent;
+    color: white;
+    font-size: 14px;
+  }
+
+  .search-box button {
+    border: none;
+    background: #0f0;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #000;
+    transition: 0.3s;
+  }
+
+  .search-box button:hover {
+    background: white;
+    color: #0f0;
+  }
+
+
+
+
+.container {
+    width: 70%;
+    height: 50px;
+    display: flex;
+    border: 3px solid green;
+    align-content: center;
+    margin-left: 160px;
+    border-radius: 10px;
+    
+    
+
+}
+
+
+
+
+
+
+
+.hi{
+    height: 250px;
+    width: 50%;
+    background-color:black;
+    border: 2px solid green;
+    margin-top: 60px;
+    margin-left: 350px;
+    border-radius: 20px;
+}
+
+
+.hi h3{
+    color: #27F565;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 25px;
+}
+
+.hi p{
+    color: white;
+    font-size: 15px;
+    margin-left: 25px;
+}
+
+.img {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin-left: 500px;
+    margin-bottom: 150px;
+    border: 3.5px solid green;
+   
+}
+
+.edu h3{
+    color: #50F527;
+    font-size: 25px;
+    margin-left: 50px;
+    margin-top: 150px;
+}
+
+.pom{
+    color: #27F565;
+    margin-left: 50px;
+}
+
+.pom2{
+      color: #27F565;
+      margin-left: 50px;
+}
+
+.all{
+     color: #27F565;
+     margin-left: 50px;
+     margin-top: 15px;
+}
+
+.about {
+    width: 70%;
+    height: 150px;
+    border: 2px solid green;
+    margin-left: 160px;
+    margin-top: 50px;
+    border-radius: 10px;
+    background-color: black;
+}
+
+
+.about h3 {
+    color: #27F565;
+    font-size: 25px;
+    margin-left: 25px;
+    margin-top: 20px;
+}
+
+.about p {
+    color: white;
+    font-size: 15px;
+    margin-left: 25px;
+    margin-top: 10px;
+}
+.footer{
+    height: 100px;
+    width: 100%;
+    color: black;
+    border: 3px solid green;
+    margin-top: 250px;
+    border-radius: 10px
+}
+
+ :root {
+    --green: #00ff66;
+    --black: #0b0b0b;
+  }
+
+  .slideshow {
+    background: var(--black);
+    padding: 18px;
+  }
+
+  .slider {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 2px solid var(--green);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 24px rgba(0,255,102,0.15), inset 0 0 0 1px #003b1f;
+    background:var(--green);
+    height: 470px;
+    width: 700px;
+  }
+
+  /* Gradient mask edges */
+  .slider::before,
+  .slider::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 80px;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .slider::before {
+    left: 0;
+    background: linear-gradient(to right, var(--black), rgba(0,0,0,0));
+  }
+  .slider::after {
+    right: 0;
+    background: linear-gradient(to left, var(--black), rgba(0,0,0,0));
+  }
+
+  .slides {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    animation: slide-scroll 24s linear infinite;
+  }
+
+  /* Pause on hover */
+  .slider:hover .slides {
+    animation-play-state: paused;
+  }
+
+  .slides img {
+    width: 100%;
+    max-width: 1000px;          /* keeps each frame same width */
+    aspect-ratio: 16 / 9;       /* responsive height */
+    object-fit: cover;
+    flex: 0 0 100%;             /* each image takes full frame width */
+    filter: saturate(0.95) contrast(1.05);
+    outline: 1px solid #003b1f;
+  }
+
+  /* Animated translation: we duplicated the first 3 images at the end,
+     so we translate by 300% (3 frames) to loop seamlessly. */
+  @keyframes slide-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-300%); }
+  }
+
+  /* Optional tiny progress bar */
+  .slider::marker { display: none; }
+
+
+
+.footer p{
+    color: #27F565;
+    text-align: center;
+    text-align: center;
+}
